@@ -257,8 +257,12 @@ h2 { font-size: clamp(28px, 3.2vw, 48px); }
 .ficha--horarios { grid-template-columns: 1fr 1fr; column-gap: 20px; margin: 0 0 24px; }
 .processo { width: 100%; max-width: 940px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(24px, 4vw, 56px); align-items: center; }
 .processo-video { display: block; height: min(78vh, 680px); width: auto; max-width: 100%; aspect-ratio: 9 / 16; background: #000; border: 1px solid var(--linha); border-radius: var(--raio); }
+.processo--teste { grid-template-columns: auto minmax(0, 1fr); margin-top: clamp(64px, 12vh, 128px); }
+.processo--teste > .painel { grid-column: 2; grid-row: 1; }
+.processo--teste > .processo-video { grid-column: 1; grid-row: 1; }
 @media (max-width: 860px) {
   .processo { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .processo--teste > .painel, .processo--teste > .processo-video { grid-column: 1; grid-row: auto; }
   .processo-video { width: min(100%, 360px); height: auto; }
 }
 .botao--contorno { background: transparent; color: var(--acento); border: 1px solid var(--acento); }
